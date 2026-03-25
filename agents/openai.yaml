@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Audio Cue"
+  short_description: "Install Codex sound cue wrapper"
+  default_prompt: "Use $codex-audio-cue to install a short completion sound for Codex CLI on this machine."
